@@ -1,1 +1,111 @@
-
+The James Webb Space Telescope observes the universe mainly in infrared light, which lets it see through dust and study very distant galaxies.
+Webb orbits the Sun near a point called the second Lagrange point, about 1.5 million kilometres from Earth.
+The Hubble Space Telescope was launched in 1990 and has been orbiting Earth ever since, taking detailed images of stars, nebulae and galaxies.
+Hubble's observations helped astronomers measure how fast the universe is expanding.
+The Perseverance rover landed in Jezero Crater on Mars in February 2021 to search for signs of ancient microbial life.
+Perseverance collects rock samples that may one day be returned to Earth for study in laboratories.
+The small helicopter Ingenuity showed that powered, controlled flight is possible in the thin atmosphere of Mars.
+Mars has a thin atmosphere made mostly of carbon dioxide, so its surface is cold and dry compared with Earth.
+Curiosity, a car-sized rover, has been exploring Gale Crater on Mars since 2012.
+Olympus Mons on Mars is the tallest known volcano in the solar system.
+NASA's Artemis program aims to return astronauts to the Moon and build a long-term presence there.
+The Orion spacecraft is designed to carry astronauts beyond low Earth orbit on deep space missions.
+The Space Launch System is a powerful rocket built to send Orion and its crew toward the Moon.
+The Apollo missions between 1969 and 1972 landed twelve astronauts on the Moon.
+The International Space Station orbits Earth about every ninety minutes and has hosted astronauts from many countries.
+Astronauts on the space station experience microgravity, which affects their muscles, bones and the way fluids move in the body.
+An exoplanet is a planet that orbits a star other than our Sun.
+The transit method finds exoplanets by detecting the small dip in a star's brightness when a planet passes in front of it.
+Thousands of exoplanets have been confirmed so far, and they range from small rocky worlds to giant gas planets.
+The habitable zone is the range of distances from a star where liquid water could exist on a planet's surface.
+The Kepler space telescope found thousands of planets and planet candidates by watching a single patch of sky for years.
+The TESS mission surveys nearly the whole sky to find planets around bright, nearby stars.
+The Sun is a star made mostly of hydrogen and helium, and its energy comes from nuclear fusion in its core.
+Solar flares and coronal mass ejections can disturb satellites, power grids and radio communications on Earth.
+The Parker Solar Probe flies closer to the Sun than any spacecraft before it to study the solar wind.
+The heliosphere is the huge bubble of charged particles from the Sun that surrounds the solar system.
+Voyager 1, launched in 1977, is the most distant human-made object and travels through interstellar space.
+Voyager 1 and Voyager 2 each carry a golden record with sounds and images from Earth.
+Jupiter is the largest planet in the solar system, and its Great Red Spot is a storm that has lasted for centuries.
+Saturn's rings are made mostly of pieces of ice, ranging in size from tiny grains to large chunks.
+The Cassini spacecraft spent thirteen years studying Saturn and its moons before ending its mission in 2017.
+Europa, a moon of Jupiter, has a hidden ocean of liquid water beneath its icy crust.
+Scientists are interested in Enceladus because jets of water vapour and ice grains erupt from its south pole.
+The New Horizons spacecraft flew past Pluto in 2015 and sent back the first close-up images of the dwarf planet.
+The Milky Way is a barred spiral galaxy that contains hundreds of billions of stars.
+Galaxies are often grouped by shape into spiral, elliptical and irregular types.
+Spiral galaxies have flat rotating disks with arms where many young stars form.
+Elliptical galaxies are smooth and rounded and are made mostly of older stars.
+When two galaxies collide, gravity can pull out long tails of stars and trigger bursts of new star formation.
+A black hole is a region of space where gravity is so strong that nothing, not even light, can escape.
+The Chandra X-ray Observatory detects X-rays from extremely hot regions such as the gas around black holes.
+A supernova is the explosion of a massive star at the end of its life, and it spreads heavy elements through space.
+A nebula is a cloud of gas and dust where new stars can be born.
+The Pillars of Creation are towering columns of gas and dust in the Eagle Nebula that both Hubble and Webb have imaged.
+Light from distant galaxies takes billions of years to reach us, so telescopes show us the universe as it was long ago.
+The cosmic microwave background is faint radiation left over from the early universe.
+NASA's Earth-observing satellites track changes in sea level, ice sheets, forests and the atmosphere.
+The Landsat satellites have provided a continuous record of the land surface of Earth for more than fifty years.
+Satellite images help scientists monitor cities, farms and changes in land use over time.
+A rocket works by pushing hot gas out of its engine in one direction, which pushes the rocket in the opposite direction.
+A spacecraft in orbit is constantly falling around Earth, and its high sideways speed keeps it from hitting the ground.
+Spacecraft heading to Mars are usually launched during a planned window when the two planets are well placed, which saves fuel.
+The OSIRIS-REx mission collected a sample from the asteroid Bennu and returned it to Earth in 2023.
+The DART mission hit the asteroid moonlet Dimorphos in 2022 to test whether a spacecraft can change an asteroid's path.
+Asteroids are rocky leftovers from the early solar system, and most of them orbit between Mars and Jupiter.
+Comets are icy bodies that grow glowing tails when they get close to the Sun and their ice turns to gas.
+The Mars Reconnaissance Orbiter studies the Martian surface from orbit using powerful cameras and spectrometers.
+A spectrograph splits light into its colours so astronomers can learn what an object is made of and how fast it moves.
+NASA's Deep Space Network uses large radio antennas to let mission teams communicate with spacecraft across the solar system.
+Astronomers use images from space telescopes to classify galaxies by shape, which helps them study how galaxies form and change.
+Citizen scientists in projects such as Galaxy Zoo help classify galaxy images, and their votes supply the labels used in many galaxy datasets.
+The Sun's gravity holds the eight planets, their moons, and countless asteroids and comets in orbit around it.
+Mercury is the smallest planet in the solar system and the closest one to the Sun.
+Venus has a thick atmosphere of carbon dioxide that traps heat and makes it the hottest planet in the solar system.
+Earth is the only planet known to support life, and about seventy percent of its surface is covered by water.
+Uranus and Neptune are called ice giants because they contain large amounts of water, ammonia and methane ices.
+Neptune was found in 1846 after astronomers noticed that the orbit of Uranus was being tugged by an unseen planet.
+Pluto was reclassified as a dwarf planet in 2006 by the International Astronomical Union.
+The Kuiper Belt is a region beyond Neptune filled with icy bodies, including Pluto.
+Titan, the largest moon of Saturn, has a thick atmosphere and lakes of liquid methane and ethane on its surface.
+The Dragonfly mission is planned to send a rotorcraft to explore the surface of Titan.
+Io, a moon of Jupiter, is the most volcanically active world in the solar system.
+The Juno spacecraft has been orbiting Jupiter since 2016 to study its atmosphere, magnetic field and interior.
+The Europa Clipper mission is designed to make many close flybys of Europa to study whether it could support life.
+The Lunar Reconnaissance Orbiter has mapped the surface of the Moon in great detail since 2009.
+Scientists believe water ice may be trapped in permanently shadowed craters near the poles of the Moon.
+The gravity of the Moon is about one sixth of the gravity of Earth, which is why Apollo astronauts could bounce across the surface.
+Tides in the oceans of Earth are caused mainly by the gravitational pull of the Moon, with some help from the Sun.
+A solar eclipse happens when the Moon passes between the Sun and Earth and blocks some or all of the sunlight.
+A light-year is the distance light travels in one year, which is roughly nine and a half trillion kilometres.
+The nearest star to the Sun, Proxima Centauri, is about four light-years away.
+Stars are born in dense clouds of gas and dust and shine by fusing hydrogen into helium.
+When a star like the Sun runs out of fuel, it swells into a red giant and later sheds its outer layers.
+A neutron star is the dense core left behind after a massive star explodes, and it can spin many times each second.
+Pulsars are rotating neutron stars that send out beams of radiation that appear as regular pulses to telescopes.
+Dark matter does not give off light, but astronomers detect it through its gravitational effects on galaxies.
+The universe is about 13.8 billion years old, according to measurements of the cosmic microwave background.
+The Andromeda galaxy is the nearest large spiral galaxy to the Milky Way and is moving toward us.
+Gravitational lensing occurs when the gravity of a massive object bends light from a more distant source behind it.
+The Spitzer Space Telescope observed infrared light and helped astronomers study young stars and distant galaxies.
+The Fermi Gamma-ray Space Telescope studies some of the most energetic events in the universe, such as gamma-ray bursts.
+The Nancy Grace Roman Space Telescope is being built to survey large areas of the sky and study dark energy.
+NASA's Space Shuttle program flew 135 missions between 1981 and 2011.
+The Space Shuttle was reusable, and its orbiters carried crews and cargo to low Earth orbit.
+Mission control teams use telemetry, which is data sent from the spacecraft, to monitor its health and position.
+Because radio signals take time to travel, messages between Earth and Mars can take anywhere from a few minutes to over twenty minutes each way.
+A launch window is the period of time when a rocket can be launched to reach its target.
+Heat shields protect a spacecraft from extreme temperatures when it re-enters the atmosphere of a planet.
+Solar panels provide electricity to many spacecraft, while distant probes may use radioisotope power systems instead.
+Ion engines push a spacecraft gently by accelerating charged particles, which makes them very efficient for long missions.
+Cubesats are small, low-cost satellites that let universities and small teams carry out space experiments.
+Remote sensing means collecting information about Earth or other planets from a distance using satellites or aircraft.
+Infrared and ultraviolet images from space reveal features of galaxies that cannot be seen with ordinary visible light.
+Astronomers often combine observations from different telescopes to build a fuller picture of a single object.
+Machine learning is now used to help astronomers sort through huge numbers of telescope images and find unusual objects.
+Deep learning models can learn to classify galaxy shapes from images, but they need large labelled datasets and careful testing.
+Generative models can create realistic space images, but those images are illustrations and should never be mistaken for real observations.
+Space debris, such as old satellites and fragments from collisions, is a growing hazard for working spacecraft in orbit.
+Light pollution from cities makes it harder to see faint stars and galaxies with the naked eye.
+Observatories are often built on high mountains or placed in space to avoid the blurring caused by the atmosphere of Earth.
+Meteor showers happen when Earth passes through the dust and debris left behind by a comet.
