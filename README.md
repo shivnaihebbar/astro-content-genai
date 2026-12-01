@@ -38,15 +38,4 @@ MODEL_CARD.md  AI_USE.md  model card and AI-use declaration
 ## Data sources and licences
 - NASA articles: NASA content is generally public domain under NASA's media usage guidelines, with third-party material excepted. Every sentence is listed with its URL, licence note and retrieval date in `data/sources.csv`; pages mentioning copyright or permission were skipped.
 - Galaxy10 DECaLS (astroNN): images from the DECaLS survey, labels from Galaxy Zoo volunteers. <check and write the dataset's licence/terms from the astroNN and Galaxy Zoo pages>
-- Models: GPT-2 small, BERT base uncased, Stable Diffusion v1.5 (check each model's licence on its Hugging Face page).
-
-## Results (fill from outputs/results.json)
-| Item | Value |
-|---|---|
-| GPT-2 validation perplexity before / after | <fill> |
-| BERT on-domain classifier test accuracy | <fill> |
-| CNN test accuracy (trained on what) | <fill> |
-| Twist 0: perplexity and on-domain rate, plain vs template | <fill> |
-
-## Limitations
-Small data (1000 images at 64 px), GPT-2 small can state false facts, Stable Diffusion images are illustrations and not scientific data. See `MODEL_CARD.md`.
+- Models: GPT-2 small, BERT base uncased, Stable Diffusion v1.5.
