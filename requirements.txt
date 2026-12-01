@@ -1,0 +1,18 @@
+# Unpinned on purpose: run once on Colab, then pin the versions that worked (pip freeze | grep -i -E "torch|tensorflow|transformers|diffusers|gradio")
+tensorflow
+torch
+transformers
+diffusers
+accelerate
+gradio
+datasets
+h5py
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+pillow
+nltk
+beautifulsoup4
+requests
